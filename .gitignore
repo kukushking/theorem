@@ -36,3 +36,7 @@ __pycache__/
 .*.aux
 .lia.cache
 .nia.cache
+
+# local research scratch (not part of the repo)
+reports/
+research_notes/

@@ -97,7 +97,9 @@ Once the Lean rungs are done, spend an hour or two in **Coq** (renamed the **Roc
 Prover** in 2025): `brew install rocq`, then `cd 05-coq` and take the three files
 in order. One reading rule first, from the rung's README: **never read a proof
 script as text** — it's a transcript of an interactive session, and the
-information lives in the goal panel (VS Code + VsCoq), not in the tactic names.
+information lives in the goal panel (VS Code + the **VsCoq Legacy** extension —
+it uses the `coqidetop` binary brew already installed; the modern VsCoq extension
+needs an opam-built server, skip it), not in the tactic names.
 
 **Part 1 — `program.v`** is Coq as a programming language, no logic symbols:
 define `add` and a running sum, run them with `Compute` (the answers print at

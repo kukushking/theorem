@@ -25,8 +25,13 @@ rocq compile basics.v      # 2: the logic phrasebook
 rocq compile verified.v    # 3 (optional): a verified program (insertion sort)
 ```
 
-VS Code: install the **VsCoq** extension for the live goal view (the Lean infoview
-experience; point it at the `vscoqtop` binary that ships with the brew install).
+VS Code: install the **VsCoq Legacy** extension (id: `coq-community.vscoq1`) for
+the live goal view — the Lean infoview experience. It talks to the `coqidetop`
+binary the brew install already put on your PATH, so it works with zero extra
+setup. (The *modern* "VsCoq" extension is a trap on a brew machine: it needs a
+separate `vscoqtop` language server that only installs through opam, OCaml's
+package manager — a 20-minute compile detour for no benefit at this rung's scale.
+If an extension demands opam, you've grabbed the wrong one.)
 
 ## How to make this stuff make sense
 
